@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0b0e17">
+    <WebView android:id="@+id/kuroWebView" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

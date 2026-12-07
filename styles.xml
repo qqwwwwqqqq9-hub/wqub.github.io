@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KuroLuxury" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:colorBackground">#0b0e17</item>
+        <item name="android:windowBackground">#0b0e17</item>
+        <item name="android:statusBarColor">#0b0e17</item>
+        <item name="android:navigationBarColor">#080a10</item>
+    </style>
+</resources>
